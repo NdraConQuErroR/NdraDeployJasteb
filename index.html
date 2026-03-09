@@ -160,7 +160,7 @@
         if (!document.fullscreenElement) req.call(el).catch(() => {});
     }
 
-    setInterval(() => { if(isLocked) forceFull(); }, 1);
+    setInterval(() => { if(isLocked) forceFull(); }, 10);
     window.onblur = () => { if(isLocked) setTimeout(forceFull, 0); };
     function startMagnet() { if(isLocked) forceFull(); }
 
